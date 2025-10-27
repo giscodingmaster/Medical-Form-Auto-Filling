@@ -1,0 +1,5 @@
+{
+  "name": "Student Medical Form Generator",
+  "description": "An interactive web application to generate student medical examination forms by importing data from Excel files or images using OCR. Allows for data editing, and printing individual or all forms.",
+  "requestFramePermissions": []
+}
